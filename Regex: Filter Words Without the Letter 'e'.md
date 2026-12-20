@@ -14,7 +14,14 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+import re
+def filter_no_e(items):
+    pattern = re.compile(r"^[^e]*$")
+    return [item for item in items if pattern.match(item)]
+words = ["apple", "sky", "banana", "dry", "tree", "gym", "hello", "python"]
+print(filter_no_e(words))  # ['sky', 'banana', 'dry', 'gym', 'python']
 ## Output
-'
+<img width="632" height="396" alt="image" src="https://github.com/user-attachments/assets/8c168565-67d3-4ad6-8a9a-a5821bd41979" />
+
 ## Result
+The program was sucessfully executed.
