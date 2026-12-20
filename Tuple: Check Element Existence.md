@@ -10,8 +10,11 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
-
+data = ('a', 'n', 5, 8, 'z')
+print('n' in data)  
+print(8 in data)    
 ## Output
+<img width="253" height="263" alt="image" src="https://github.com/user-attachments/assets/3436687d-23b5-421c-a517-3a712ed5483e" />
 
 ## Result
+The program was sucessfully executed
